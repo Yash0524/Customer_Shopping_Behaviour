@@ -1,0 +1,33 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.vscode/
+.local-backup/
+.github/modernize/.runtime/
+*.log
+*.tmp
+*.temp
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+.pytest_cache/
+.jupyter/
+*.pbix.autorecovery
+/dist/
+
+# Personal interview preparation
+RESUME_AND_INTERVIEW.md
+
+# Internal development report
+reports/COMPLETION_REPORT.md
+
+# Local backups and distribution files
+.local-backup/
+dist/
